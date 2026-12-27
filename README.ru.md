@@ -6,6 +6,8 @@
 > **Версия 1.0.** Основной проверенный режим — SFTP. FTPS экспериментальный. Делайте копии важных данных.
 
 ![Главное окно](docs/screenshots/main.png)
+![Connection](docs/screenshots/connect.png)
+![Settings](docs/screenshots/settings.png)
 
 ## Возможности
 - Две панели (Mac и сервер), назад / вперёд / вверх, ввод пути вручную
