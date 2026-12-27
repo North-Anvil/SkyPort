@@ -23,7 +23,7 @@
 Requires a Mac with Apple silicon, macOS 14+ and Command Line Tools (`xcode-select --install`).
 
 ```bash
-git clone https://github.com/USERNAME/SkyPort.git
+git clone https://github.com/North-Anvil/SkyPort.git
 cd SkyPort
 bash build.sh
 ```
