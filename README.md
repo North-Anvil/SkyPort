@@ -5,7 +5,7 @@
 
 > **Version 1.0.** SFTP is the main tested mode. FTPS is experimental. The interface is currently in Russian only.
 
-![Main window](docs/screenshots/main (1).png)
+![Main window](docs/screenshots/main.png)
 
 ## Features
 - Two panels (Mac and server), back / forward / up, editable path
